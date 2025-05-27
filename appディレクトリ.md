@@ -106,6 +106,7 @@ export default function App() {
 
 ---
 
+
 ## 追記方法
 
 新しいファイルやコンポーネントを追加した場合は、  
@@ -113,6 +114,6 @@ export default function App() {
 - 主な関数やエクスポート
 - 主要なコード例
 
-をこのWikiに追記してください。
+をこのWikiに追記
 
 ---
