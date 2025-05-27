@@ -1,6 +1,58 @@
 # プロジェクト構成・ファイル解説
 
-## 1. `src/app/globals.css`
+---
+
+## 1. `src/app/layout.tsx`
+
+全ページ共通のレイアウトを定義するファイルです。
+
+- Google Fontsの「Geist」「Geist Mono」を読み込み、CSS変数として利用。
+- `metadata`でページタイトル・説明文を設定。
+- すべてのページで共通となるHTML構造（`<html>`, `<body>`）を定義。
+- `<body>`タグにフォントのCSS変数と`antialiased`クラスを付与。
+
+**主な関数・エクスポート:**
+- `RootLayout`: 全ページのラッパーとなるReactコンポーネント。
+- `metadata`: Next.jsのSEO用メタデータ。
+
+```tsx
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}
+```
+
+---
+
+## 2. `src/app/page.tsx`
+
+トップページのエントリーポイントです。
+
+- `@/components/TouristSpotApp` をインポートし、トップページで表示。
+- ここでは`TouristSpotApp`コンポーネントのみを返すシンプルな構成。
+
+**主な関数・エクスポート:**
+- `App`: トップページのReactコンポーネント。
+
+```tsx
+export default function App() {
+  return <TouristSpotApp />;
+}
+```
+---
+
+## 3. `src/app/globals.css`
 
 全体のスタイルを管理するグローバルCSSファイルです。
 
@@ -37,58 +89,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 ```
-
 ---
-
-## 2. `src/app/layout.tsx`
-
-全ページ共通のレイアウトを定義するファイルです。
-
-- Google Fontsの「Geist」「Geist Mono」を読み込み、CSS変数として利用。
-- `metadata`でページタイトル・説明文を設定。
-- すべてのページで共通となるHTML構造（`<html>`, `<body>`）を定義。
-- `<body>`タグにフォントのCSS変数と`antialiased`クラスを付与。
-
-**主な関数・エクスポート:**
-- `RootLayout`: 全ページのラッパーとなるReactコンポーネント。
-- `metadata`: Next.jsのSEO用メタデータ。
-
-```tsx
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
-    </html>
-  );
-}
-```
-
----
-
-## 3. `src/app/page.tsx`
-
-トップページのエントリーポイントです。
-
-- `@/components/TouristSpotApp` をインポートし、トップページで表示。
-- ここでは`TouristSpotApp`コンポーネントのみを返すシンプルな構成。
-
-**主な関数・エクスポート:**
-- `App`: トップページのReactコンポーネント。
-
-```tsx
-export default function App() {
-  return <TouristSpotApp />;
-}
-```
-
 
 # まとめ
 
