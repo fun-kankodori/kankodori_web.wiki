@@ -89,13 +89,6 @@ export default function App() {
 }
 ```
 
----
-
-## 4. `@/components/TouristSpotApp`
-
-※このファイルは現時点で内容が提供されていませんが、観光地アプリのメインコンポーネントであることが推測されます。
-
----
 
 # まとめ
 
