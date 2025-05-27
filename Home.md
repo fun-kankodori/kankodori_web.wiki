@@ -1,6 +1,6 @@
 # **観光地検索支援システムのweb**
 
-src/
+`src/
 ├── app/                    # Next.js App Router
 │   ├── layout.tsx         # レイアウト設定
 │   ├── page.tsx           # メインページ
@@ -20,4 +20,4 @@ src/
 ├── types/                # TypeScript型定義
 │   └── index.ts          # 共通型
 └── constants/            # 定数定義
-    └── index.ts          # アプリ設定
+    └── index.ts          # アプリ設定`
