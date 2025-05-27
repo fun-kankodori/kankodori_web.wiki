@@ -18,8 +18,8 @@ src/
 ├── hooks/                  # カスタムフック
 │   ├── useApi.ts           # API通信
 │   └── useAppState.ts      # 状態管理
-├── types/                # TypeScript型定義
-│   └── index.ts          # 共通型
-└── constants/            # 定数定義
-    └── index.ts          # アプリ設定
+├── types/                  # TypeScript型定義
+│   └── index.ts            # 共通型
+└── constants/              # 定数定義
+    └── index.ts            # アプリ設定
 ```
